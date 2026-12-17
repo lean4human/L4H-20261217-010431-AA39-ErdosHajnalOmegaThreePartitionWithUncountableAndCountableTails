@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-010431-AA39-ErdosHajnalOmegaThreePartitionWithUncountableAndCountableTails",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "67a727a4229f3cf7a126a3a3e93da8b7de44aceb858c4197ab7e1b1063778282",
+      "source": {
+        "revision": "dcb0ead0d80740dc7322f69d7be14ce9957fa9e3",
+        "path": "README.md",
+        "sha256": "eec6307823432399c7e410947517499469ba1ed2e54e8788e901931df4528230",
+        "authors": [
+          "Paul Erdős",
+          "András Hajnal"
+        ],
+        "locator": "Erdős Problems 1172, main statement, second displayed relation under GCH. The problem index lists item 7.87 of the 1999 conference booklet.",
+        "prior_credit": "Erdős and Hajnal report Shelah’s symmetric relation with two copies of omega two plus omega in their 1974 paper, printed page 273. The first color in the indexed question asks for the larger order type omega two plus omega one. Erdős 与 Hajnal 在 1974 年论文印刷页 273 记载了 Shelah 的对称结论，两种颜色都要求第二不可数始序数加欧米伽。题目第一种颜色要求更大的阶型，即第二不可数始序数加第一不可数始序数。"
+      },
+      "reading": {
+        "en": {
+          "statement": "Assume GCH. Does the following partition relation hold?\n\n$$\\omega_3\\to (\\omega_2+\\omega_1,\\omega_2+\\omega)^2$$\n\nThe relation $\\alpha\\to(\\beta,\\gamma)^2$ says that every coloring of the two-element subsets of $\\alpha$ with colors zero and one has either a subset of order type $\\beta$ whose pairs all have color zero or a subset of order type $\\gamma$ whose pairs all have color one. Each subset has the inherited order from $\\alpha$.",
+          "title": "Erdős–Hajnal partition relation for omega three with uncountable and countable tails",
+          "value": "The target specifies how the two ordinal tails differ while keeping the same second uncountable initial segment in both colors."
+        },
+        "zh": {
+          "statement": "假设 GCH。下列分拆关系是否成立？\n\n$$\\omega_3\\to (\\omega_2+\\omega_1,\\omega_2+\\omega)^2$$\n\n分拆关系 $\\alpha\\to(\\beta,\\gamma)^2$ 表示，对 $\\alpha$ 的所有二元子集用零和一两种颜色染色后，总有一个阶型为 $\\beta$ 且所有二元子集均为零色的子集，或一个阶型为 $\\gamma$ 且所有二元子集均为一色的子集。各子集使用从 $\\alpha$ 继承的顺序。",
+          "title": "第三不可数始序数到带不可数与可数尾部阶型的分拆关系",
+          "value": "这一定式在两种颜色中都保留第二不可数始序数作为初段，并明确两种颜色各自所需的尾部阶型。"
+        }
+      }
+    }
+  }
 }
